@@ -10,11 +10,10 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
-<?import org.kordamp.ikonli.javafx.FontIcon?>
 
-<BorderPane minHeight="350.0" minWidth="550.0" prefHeight="450.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+<BorderPane minHeight="350.0" minWidth="550.0" prefHeight="450.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="spyte.xyz.radiopico_gui.RadioPicoController">
    <left>
-      <!-- Panel boczny ze stałą szerokością minimalną i wspólnymi odstępami -->
       <VBox minWidth="240.0" prefWidth="260.0" spacing="12.0" style="-fx-background-color: #f4f4f4; -fx-border-color: #dcdcdc; -fx-border-width: 0 1 0 0;" BorderPane.alignment="CENTER">
          <padding>
             <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
@@ -32,7 +31,7 @@
             <HBox alignment="CENTER_LEFT" spacing="8.0">
                <children>
                   <ComboBox fx:id="bleDeviceComboBox" maxWidth="1.7976931348623157E308" promptText="Skanuj..." HBox.hgrow="ALWAYS" />
-                  <Button mnemonicParsing="false">
+                  <Button fx:id="refresh_btn" mnemonicParsing="false" onAction="#onHelloButtonClick">
                      <graphic>
                         <FontIcon iconLiteral="mdi2r-refresh" iconSize="18" />
                      </graphic>
@@ -90,7 +89,6 @@
    </left>
 
    <center>
-      <!-- Obszar roboczy, który zajmie całą pozostałą część okna przy skalowaniu -->
       <VBox alignment="CENTER" spacing="10.0" BorderPane.alignment="CENTER">
          <padding>
             <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
