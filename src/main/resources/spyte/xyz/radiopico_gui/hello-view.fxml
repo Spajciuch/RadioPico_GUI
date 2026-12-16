@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+<?import io.github.palexdev.materialfx.controls.MFXComboBox?>
+<?import io.github.palexdev.materialfx.controls.MFXTextField?>
 <?import javafx.geometry.Insets?>
-<?import javafx.scene.control.Button?>
-<?import javafx.scene.control.ComboBox?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.Separator?>
-<?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
-
 <?import org.kordamp.ikonli.javafx.FontIcon?>
+
 <BorderPane minHeight="350.0" minWidth="550.0" prefHeight="450.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="spyte.xyz.radiopico_gui.RadioPicoController">
    <left>
       <VBox minWidth="240.0" prefWidth="260.0" spacing="12.0" style="-fx-background-color: #f4f4f4; -fx-border-color: #dcdcdc; -fx-border-width: 0 1 0 0;" BorderPane.alignment="CENTER">
@@ -27,15 +27,18 @@
 
             <Separator />
 
-            <Label text="Wybierz urządzenie BLE" />
+            <Label text="Wybierz urządzenie BLE">
+               <font>
+                  <Font name="System Bold" size="13.0" />
+               </font></Label>
             <HBox alignment="CENTER_LEFT" spacing="8.0">
                <children>
-                  <ComboBox fx:id="bleDeviceComboBox" maxWidth="1.7976931348623157E308" promptText="Skanuj..." HBox.hgrow="ALWAYS" />
-                  <Button fx:id="refresh_btn" mnemonicParsing="false" onAction="#onHelloButtonClick">
+                  <MFXComboBox fx:id="bleDeviceComboBox" floatMode="DISABLED" floatingText="Lista urządzeń" maxWidth="1.7976931348623157E308" promptText="Skanuj..." HBox.hgrow="ALWAYS" />
+                  <MFXButton fx:id="refresh_btn" contentDisplay="GRAPHIC_ONLY" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#onHelloButtonClick" HBox.hgrow="ALWAYS">
                      <graphic>
                         <FontIcon iconLiteral="mdi2r-refresh" iconSize="18" />
                      </graphic>
-                  </Button>
+                  </MFXButton>
                </children>
             </HBox>
 
@@ -44,41 +47,40 @@
             <Label text="Ustawienia częstotliwości" />
             <HBox alignment="CENTER_LEFT" spacing="8.0">
                <children>
-                  <!-- TextField elastycznie wypełnia przestrzeń przed jednostką MHz -->
-                  <TextField fx:id="frequencyField" promptText="np. 101.5" HBox.hgrow="ALWAYS">
+                  <MFXTextField fx:id="frequencyField" floatingText="Częstotliwość" maxHeight="1.7976931348623157E308" prefHeight="12.0" prefWidth="74.0" promptText="np. 101.5" HBox.hgrow="NEVER">
                      <font>
                         <Font size="15.0" />
                      </font>
-                  </TextField>
+                  </MFXTextField>
                   <Label text="MHz">
                      <font>
-                        <Font size="14.0" />
+                        <Font size="18.0" />
                      </font>
                   </Label>
                </children>
             </HBox>
-            <HBox alignment="CENTER" prefHeight="70.0" prefWidth="229.0" spacing="10.0">
+            <HBox alignment="CENTER" prefHeight="51.0" prefWidth="229.0" spacing="10.0">
                <children>
-                  <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" HBox.hgrow="ALWAYS">
+                  <MFXButton contentDisplay="GRAPHIC_ONLY" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" HBox.hgrow="ALWAYS">
                      <graphic>
                         <FontIcon iconLiteral="mdi2s-skip-backward" iconSize="18" />
                      </graphic>
-                  </Button>
-                  <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" HBox.hgrow="ALWAYS">
+                  </MFXButton>
+                  <MFXButton contentDisplay="GRAPHIC_ONLY" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" HBox.hgrow="ALWAYS">
                      <graphic>
                         <FontIcon iconLiteral="mdi2s-skip-previous" iconSize="18" />
                      </graphic>
-                  </Button>
-                  <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" HBox.hgrow="ALWAYS">
+                  </MFXButton>
+                  <MFXButton contentDisplay="GRAPHIC_ONLY" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" HBox.hgrow="ALWAYS">
                      <graphic>
                         <FontIcon iconLiteral="mdi2s-skip-next" iconSize="18" />
                      </graphic>
-                  </Button>
-                  <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" HBox.hgrow="ALWAYS">
+                  </MFXButton>
+                  <MFXButton contentDisplay="GRAPHIC_ONLY" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" HBox.hgrow="ALWAYS">
                      <graphic>
                         <FontIcon iconLiteral="mdi2s-skip-forward" iconSize="18" />
                      </graphic>
-                  </Button>
+                  </MFXButton>
                </children>
             </HBox>
          </children>
