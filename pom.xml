@@ -57,6 +57,11 @@
             <artifactId>materialfx</artifactId>
             <version>11.17.0</version>
         </dependency>
+        <dependency>
+            <groupId>org.simpleble</groupId>
+            <artifactId>simplejavable</artifactId>
+            <version>1.5.0-dev.22</version>
+        </dependency>
     </dependencies>
 
     <build>
@@ -66,8 +71,8 @@
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.13.0</version>
                 <configuration>
-                    <source>9</source>
-                    <target>9</target>
+                    <source>10</source>
+                    <target>10</target>
                 </configuration>
             </plugin>
             <plugin>
